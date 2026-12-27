@@ -1,0 +1,322 @@
+{
+ "mavzu": "S-300V4: raketa dvigateli oʻchiq holda uchadi",
+ "fps": 30,
+ "tezlik": 13.5,
+ "urgu_rang": "#FFB020",
+ "sahnalar": [
+  {
+   "id": "ilgak",
+   "matn": "Bu raketa dvigateli oʻchiq holda uchib chiqadi.",
+   "urgu": [
+    "dvigateli oʻchiq"
+   ],
+   "keyin": 0.35,
+   "manba": "ru.wikipedia.org/wiki/С-300; pvo.guns.ru/s300v"
+  },
+  {
+   "id": "savol",
+   "matn": "Bu S-300V4 tizimi. Toʻrt tonnadan ogʻir raketani unda nima itaradi?",
+   "urgu": [
+    "Toʻrt tonnadan",
+    "nima itaradi"
+   ],
+   "keyin": 0.3,
+   "manba": "globalsecurity.org s-300v-specs (9M82, 4600 kg)"
+  },
+  {
+   "id": "ochish",
+   "matn": "Konteyner ichiga qaraymiz. Tepada yengil ikkinchi bosqich, pastda kuchli birinchi bosqich. Eng tagida esa gaz generatori.",
+   "urgu": [
+    "ikkinchi bosqich",
+    "birinchi bosqich",
+    "gaz generatori"
+   ],
+   "keyin": 0.35,
+   "manba": "en.missilery.info/node/13526 (ikki bosqich, 9,9 m)"
+  },
+  {
+   "id": "itarish",
+   "matn": "Gaz raketa ostini toʻldiradi va uni porshen kabi yuqoriga itaradi.",
+   "urgu": [
+    "porshen kabi"
+   ],
+   "keyin": 0.2
+  },
+  {
+   "id": "namoyish",
+   "matn": "",
+   "davom": 3.0
+  },
+  {
+   "id": "yoqish",
+   "matn": "Raketa havoda qiyshayadi, va faqat shundan keyin dvigatel yonadi.",
+   "urgu": [
+    "shundan keyin"
+   ],
+   "keyin": 1.6,
+   "manba": "ru.wikipedia.org/wiki/9М83; titus.kz"
+  },
+  {
+   "id": "nega",
+   "matn": "Nega bunday? Shunda olov uchirgichga urilmaydi, mashina ham nishon tomonga burilmaydi.",
+   "urgu": [
+    "olov",
+    "burilmaydi"
+   ],
+   "keyin": 0.35
+  },
+  {
+   "id": "nishon",
+   "matn": "Tizim sekundiga toʻrt yarim kilometrgacha tezlikda uchadigan ballistik nishonga moʻljallangan.",
+   "urgu": [
+    "toʻrt yarim kilometrgacha"
+   ],
+   "keyin": 0.3,
+   "manba": "rg.ru 2021-09-25; Almaz-Antey bosh konstruktori (4500 m/s)"
+  },
+  {
+   "id": "radar",
+   "matn": "Uni avval uzoqni koʻradigan radar topadi. Raketa esa birinchi bosqichini tashlab, yoʻlida davom etadi.",
+   "urgu": [
+    "radar",
+    "birinchi bosqichini"
+   ],
+   "keyin": 0.35,
+   "manba": "radartutorial.eu 9S15, 9S19"
+  },
+  {
+   "id": "yoritish",
+   "matn": "Oxirida uchirgichning oʻz radari nishonni yoritadi. Raketa qaytgan signal tomon uchadi.",
+   "urgu": [
+    "oʻz radari",
+    "qaytgan signal"
+   ],
+   "keyin": 0.6,
+   "manba": "ausairpower.net (TELAR CW illuminator)"
+  },
+  {
+   "id": "masofa",
+   "matn": "Samolyotlarga qarshi eʼlon qilingan eng uzoq masofa: toʻrt yuz kilometr.",
+   "urgu": [
+    "toʻrt yuz kilometr"
+   ],
+   "keyin": 0.35,
+   "manba": "tass.com/defense/876665; rg.ru 2015-03-06"
+  },
+  {
+   "id": "yakun",
+   "matn": "Va bu yoʻlning hammasi oʻchiq dvigateldan boshlanadi.",
+   "urgu": [
+    "oʻchiq dvigateldan"
+   ],
+   "keyin": 1.0
+  }
+ ],
+ "effektlar": [
+  {
+   "tur": "zarba",
+   "t": 0.02
+  },
+  {
+   "tur": "vuv",
+   "t": 1.05,
+   "db": -19
+  },
+  {
+   "tur": "zarba",
+   "sahna": "savol",
+   "ulush": 0.0,
+   "db": -13
+  },
+  {
+   "tur": "vuv",
+   "sahna": "savol",
+   "soz": "Toʻrt",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "savol",
+   "soz": "unda",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "ochish",
+   "soz": "ikkinchi",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "ochish",
+   "soz": "birinchi",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "ochish",
+   "soz": "gaz",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "itarish",
+   "soz": "uni",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "nega",
+   "soz": "mashina",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "nishon",
+   "soz": "toʻrt",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "nishon",
+   "soz": "ballistik",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "radar",
+   "soz": "koʻradigan",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "radar",
+   "soz": "bosqichini",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "yoritish",
+   "soz": "nishonni",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "yoritish",
+   "soz": "Raketa",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "yakun",
+   "soz": "oʻchiq",
+   "db": -23
+  },
+  {
+   "tur": "vuv",
+   "sahna": "yoqish",
+   "ulush": 0.0,
+   "db": -20
+  },
+  {
+   "tur": "vuv",
+   "sahna": "nega",
+   "ulush": 0.0,
+   "db": -20
+  },
+  {
+   "tur": "vuv",
+   "sahna": "nishon",
+   "ulush": 0.0,
+   "db": -20
+  },
+  {
+   "tur": "vuv",
+   "sahna": "radar",
+   "ulush": 0.0,
+   "db": -20
+  },
+  {
+   "tur": "vuv",
+   "sahna": "yoritish",
+   "ulush": 0.0,
+   "db": -20
+  },
+  {
+   "tur": "vuv",
+   "sahna": "masofa",
+   "ulush": 0.0,
+   "db": -20
+  },
+  {
+   "tur": "vuv",
+   "sahna": "yakun",
+   "ulush": 0.0,
+   "db": -20
+  },
+  {
+   "tur": "skan",
+   "sahna": "ochish",
+   "ulush": 0.02
+  },
+  {
+   "tur": "zarba",
+   "sahna": "namoyish",
+   "ulush": 0.02
+  },
+  {
+   "tur": "vuv",
+   "sahna": "namoyish",
+   "ulush": 0.45,
+   "db": -19
+  },
+  {
+   "tur": "zarba",
+   "sahna": "yoqish",
+   "soz": "yonadi",
+   "db": -8
+  },
+  {
+   "tur": "zarba",
+   "sahna": "radar",
+   "soz": "tashlab",
+   "db": -14
+  },
+  {
+   "tur": "skan",
+   "sahna": "yoritish",
+   "soz": "qaytgan"
+  },
+  {
+   "tur": "tik",
+   "sahna": "ochish",
+   "soz": "ikkinchi"
+  },
+  {
+   "tur": "tik",
+   "sahna": "ochish",
+   "soz": "birinchi"
+  },
+  {
+   "tur": "tik",
+   "sahna": "ochish",
+   "soz": "gaz"
+  },
+  {
+   "tur": "tik",
+   "sahna": "yoritish",
+   "soz": "oʻz"
+  },
+  {
+   "tur": "zarba",
+   "sahna": "masofa",
+   "soz": "toʻrt",
+   "db": -15
+  }
+ ],
+ "fon": {
+  "tur": "shamol",
+  "db": -32
+ },
+ "subtitr_olcham": 68
+}
