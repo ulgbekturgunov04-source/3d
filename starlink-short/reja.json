@@ -1,0 +1,31 @@
+{
+  "mavzu": "Starlink sunʼiy yoʻldoshi: antenna burilmasdan nurni qanday buradi",
+  "fps": 30,
+  "tezlik": 13.5,
+  "urgu_rang": "#FFB020",
+  "sahnalar": [
+    { "id": "ilgak", "matn": "Bu yoʻldosh sekundiga yetti yarim kilometr uchadi. Internet beradigan antennasi esa burilmaydi.", "urgu": ["yetti yarim kilometr", "burilmaydi"], "keyin": 0.35, "manba": "v = sqrt(398600/(6371+550)) = 7,59 km/s; 480 km da 7,63 km/s. orbitalradar.com/satellite/56361. Nurlar elektron buriladi: fcc.report/IBFS/SAT-LOA-20170726-00110/1252848.pdf" },
+    { "id": "savol", "matn": "Unda signal sizni qanday topadi?", "urgu": ["qanday topadi"], "keyin": 0.4 },
+    { "id": "ochish", "matn": "Qanotlari quyoshdan tok oladi. Argon dvigateli uni orbitada ushlaydi. Pastida esa yassi antennalar.", "urgu": ["quyoshdan tok", "Argon dvigateli", "yassi antennalar"], "keyin": 0.35, "manba": "starlink.com/technology; spaceflightnow.com/2023/02/26/spacex-unveils-first-batch-of-larger-upgraded-starlink-satellites" },
+    { "id": "panjara", "matn": "Har biri mitti antennalar panjarasi. Ular toʻlqinni navbat bilan, sal kechikib chiqaradi.", "urgu": ["mitti antennalar", "sal kechikib"], "keyin": 0.3, "manba": "en.wikipedia.org/wiki/Phased_array; analog.com Phased Array Antenna Patterns, Part 1" },
+    { "id": "jarayon", "matn": "Toʻlqinlar qoʻshiladi va nur oʻzi buriladi.", "urgu": ["nur oʻzi buriladi"], "keyin": 3.6, "manba": "faza qadami = 360 * (d/lambda) * sin(burchak), d = lambda/2" },
+    { "id": "almashish", "matn": "Har oʻn besh sekundda aloqa qayta taqsimlanadi.", "urgu": ["oʻn besh sekundda"], "keyin": 0.7, "manba": "arxiv.org/html/2307.00402v1; arxiv.org/html/2601.13790v1" },
+    { "id": "lazer", "matn": "Yoʻldoshlar esa bir-biri bilan lazer orqali gaplashadi.", "urgu": ["lazer orqali"], "keyin": 0.6, "manba": "starlink.com/technology: 3 ta lazer, 200 Gbit/s gacha" },
+    { "id": "yakun", "matn": "Yoʻldosh uchadi, antenna qotib turadi. Buriladigani faqat nur.", "urgu": ["faqat nur"], "keyin": 1.1 }
+  ],
+  "effektlar": [
+    { "tur": "vuv", "sahna": "savol", "ulush": 0.0 },
+    { "tur": "tik", "sahna": "ochish", "soz": "Qanotlari" },
+    { "tur": "tik", "sahna": "ochish", "soz": "Argon" },
+    { "tur": "tik", "sahna": "ochish", "soz": "yassi" },
+    { "tur": "vuv", "sahna": "panjara", "ulush": 0.0 },
+    { "tur": "skan", "sahna": "panjara", "ulush": 0.02 },
+    { "tur": "zarba", "sahna": "jarayon", "soz": "nur" },
+    { "tur": "vuv", "sahna": "almashish", "ulush": 0.0 },
+    { "tur": "tik", "sahna": "almashish", "soz": "qayta" },
+    { "tur": "vuv", "sahna": "lazer", "ulush": 0.0 },
+    { "tur": "zarba", "sahna": "lazer", "soz": "lazer" },
+    { "tur": "vuv", "sahna": "yakun", "ulush": 0.0 }
+  ],
+  "fon": { "tur": "shamol", "db": -34 }
+}
