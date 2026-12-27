@@ -1,0 +1,435 @@
+{
+ "mavzu": "Starlink sunʼiy yoʻldoshi: tuzilishi, imkoniyati va ishlashi",
+ "fps": 30,
+ "tezlik": 14.2,
+ "urgu_rang": "#FFB020",
+ "sahnalar": [
+  {
+   "id": "ilgak",
+   "matn": "Bu yoʻldosh sekundiga yetti yarim kilometr uchadi. Internet beradigan antennasi esa burilmaydi.",
+   "urgu": [
+    "yetti yarim kilometr",
+    "burilmaydi"
+   ],
+   "keyin": 0.35,
+   "manba": "v = sqrt(398600/6921) = 7,59 km/s; orbitalradar.com/satellite/56361; fcc.report/IBFS/SAT-LOA-20170726-00110/1252848.pdf"
+  },
+  {
+   "id": "savol",
+   "matn": "Unda signal sizni qanday topadi? Javobi uning ichida.",
+   "urgu": [
+    "qanday topadi"
+   ],
+   "keyin": 0.45
+  },
+  {
+   "id": "taxlam",
+   "matn": "Raketada u yassi quti. Yigirma toʻqqiztasi bitta uchirishga sigʻadi.",
+   "urgu": [
+    "yassi quti",
+    "Yigirma toʻqqiztasi"
+   ],
+   "keyin": 0.7,
+   "manba": "spaceflightnow.com/2026/07/04 (29 ta V2 Mini); eoportal.org/satellite-missions/starlink (taxlam)"
+  },
+  {
+   "id": "qanot",
+   "matn": "Orbitada qanotlari garmonday ochiladi. Chetdan chetgacha oʻttiz metr.",
+   "urgu": [
+    "garmonday",
+    "oʻttiz metr"
+   ],
+   "keyin": 0.6,
+   "manba": "spaceflightnow.com/2023/02/26"
+  },
+  {
+   "id": "batareya",
+   "matn": "Quyoshda qanotlar tok beradi, Yer soyasida esa batareya ishlaydi.",
+   "urgu": [
+    "batareya"
+   ],
+   "keyin": 0.6,
+   "manba": "umumiy prinsip; past orbitada har aylanishning bir qismi soyada oʻtadi"
+  },
+  {
+   "id": "ichi",
+   "matn": "Qutining ichida batareya bloklari, argon baklari, burilish gʻildiraklari va elektronika bor.",
+   "urgu": [
+    "Qutining ichida"
+   ],
+   "keyin": 0.6,
+   "manba": "tarkibi: eoportal.org/satellite-missions/starlink; joylashuvi shartli"
+  },
+  {
+   "id": "argon",
+   "matn": "Uni argon dvigateli itaradi. Bu dvigatelda olov yoʻq. Argon arzon gaz, shuning uchun oldingi kripton oʻrnini egalladi.",
+   "urgu": [
+    "argon dvigateli",
+    "olov yoʻq"
+   ],
+   "keyin": 0.4,
+   "manba": "starlink.com/technology; spaceflightnow.com/2023/02/26"
+  },
+  {
+   "id": "holl",
+   "matn": "Magnit maydon elektronlarni halqa boʻylab aylantiradi. Ular argon atomiga urilib, uni zaryadli ionga aylantiradi.",
+   "urgu": [
+    "elektronlarni",
+    "zaryadli ionga"
+   ],
+   "keyin": 0.5,
+   "manba": "en.wikipedia.org/wiki/Hall-effect_thruster"
+  },
+  {
+   "id": "otilish",
+   "matn": "Elektr maydon ionlarni sekundiga yigirma besh kilometr tezlikda otib yuboradi.",
+   "urgu": [
+    "yigirma besh kilometr"
+   ],
+   "keyin": 1.2,
+   "manba": "Isp 2500 s * 9,81 = 24,5 km/s"
+  },
+  {
+   "id": "kuch",
+   "matn": "Itarish kuchi oʻn yetti gramm yukning ogʻirligicha, lekin u soatlab toʻxtamaydi.",
+   "urgu": [
+    "oʻn yetti gramm",
+    "soatlab toʻxtamaydi"
+   ],
+   "keyin": 0.5,
+   "manba": "170 mN / 9,81 = 17,3 g"
+  },
+  {
+   "id": "yulduz",
+   "matn": "Yoʻldosh qayerga qaraganini yulduzlardan biladi.",
+   "urgu": [
+    "yulduzlardan"
+   ],
+   "keyin": 0.4,
+   "manba": "eoportal.org/satellite-missions/starlink (star tracker)"
+  },
+  {
+   "id": "gildirak",
+   "matn": "Burilish uchun ichidagi gʻildirakni aylantiradi. Gʻildirak bir tomonga, quti esa teskari tomonga buriladi.",
+   "urgu": [
+    "gʻildirakni",
+    "teskari tomonga"
+   ],
+   "keyin": 1.4,
+   "manba": "control.asu.edu/Classes/MAE462/462Lecture15.pdf"
+  },
+  {
+   "id": "yassi",
+   "matn": "Pastida esa yassi antennalar.",
+   "urgu": [
+    "yassi antennalar"
+   ],
+   "keyin": 0.4,
+   "manba": "starlink.com/technology"
+  },
+  {
+   "id": "panjara",
+   "matn": "Har biri mitti antennalar panjarasi. Ular toʻlqinni navbat bilan, sal kechikib chiqaradi.",
+   "urgu": [
+    "mitti antennalar",
+    "sal kechikib"
+   ],
+   "keyin": 0.3,
+   "manba": "en.wikipedia.org/wiki/Phased_array; analog.com Phased Array Antenna Patterns, Part 1"
+  },
+  {
+   "id": "jarayon",
+   "matn": "Toʻlqinlar qoʻshiladi va nur oʻzi buriladi.",
+   "urgu": [
+    "nur oʻzi buriladi"
+   ],
+   "keyin": 3.6,
+   "manba": "faza qadami = 360 * (d/lambda) * sin(burchak)"
+  },
+  {
+   "id": "sir",
+   "matn": "Motor ham, sharnir ham kerak emas. Faqat kechikish oʻzgaradi.",
+   "urgu": [
+    "Faqat kechikish"
+   ],
+   "keyin": 0.6
+  },
+  {
+   "id": "yol",
+   "matn": "Soʻrovingiz likopchadan yoʻldoshga chiqadi, undan yerdagi stansiyaga tushib, internetga ulanadi.",
+   "urgu": [
+    "yoʻldoshga",
+    "yerdagi stansiyaga"
+   ],
+   "keyin": 0.8,
+   "manba": "starlink.com/technology; eoportal.org/satellite-missions/starlink"
+  },
+  {
+   "id": "masofa",
+   "matn": "Eski aloqa yoʻldoshlari oʻttiz olti ming kilometr balandda. Signal ularga ikki yuz qirq millisekundda borib keladi, Starlinkka esa toʻrt millisekundda.",
+   "urgu": [
+    "oʻttiz olti ming",
+    "ikki yuz qirq",
+    "toʻrt millisekundda"
+   ],
+   "keyin": 0.8,
+   "manba": "2*35786/299,8 = 239 ms; 2*550/299,8 = 3,7 ms"
+  },
+  {
+   "id": "almashish",
+   "matn": "Lekin past yoʻldosh tez uchib ketadi. Shuning uchun har oʻn besh sekundda aloqa qayta taqsimlanadi.",
+   "urgu": [
+    "oʻn besh sekundda"
+   ],
+   "keyin": 0.7,
+   "manba": "arxiv.org/html/2307.00402v1; arxiv.org/html/2601.13790v1"
+  },
+  {
+   "id": "lazer",
+   "matn": "Yoʻldoshlar bir-biri bilan lazer orqali ham gaplashadi. Shu sabab okean oʻrtasida ham internet bor. Vakuumda yorugʻlik shisha toladagidan qariyb bir yarim barobar tez yuradi.",
+   "urgu": [
+    "lazer orqali",
+    "okean oʻrtasida"
+   ],
+   "keyin": 0.6,
+   "manba": "starlink.com/technology; ispreview.co.uk 2021/09"
+  },
+  {
+   "id": "sigim",
+   "matn": "Bitta yoʻldosh sekundiga taxminan toʻqson gigabit tarqatadi va uni koʻplab nurlarga boʻladi. Yangi avlodi ming gigabitga moʻljallangan.",
+   "urgu": [
+    "toʻqson gigabit",
+    "ming gigabitga"
+   ],
+   "keyin": 0.7,
+   "manba": "V2 Mini: 80-96 Gbit/s (tomshardware, ispreview); V3: 1 Tbit/s (starlink 2024 hisoboti)"
+  },
+  {
+   "id": "soni",
+   "matn": "Ularning soni oʻn mingdan oshgan.",
+   "urgu": [
+    "oʻn mingdan"
+   ],
+   "keyin": 0.7,
+   "manba": "ispreview.co.uk, 2026-yil avgust: 30-iyun holatiga ≈10 200"
+  },
+  {
+   "id": "chetlash",
+   "matn": "Toʻqnashmaslik uchun yarim yilda ikki yuz ming martadan koʻp chetlashgan.",
+   "urgu": [
+    "ikki yuz ming"
+   ],
+   "keyin": 0.7,
+   "manba": "SpaceX FCC hisoboti: 207 152 (2025-dekabr - 2026-may), space.com"
+  },
+  {
+   "id": "umr",
+   "matn": "Umri taxminan besh yil. Oxirida dvigatel uni pastga tushiradi va u atmosferada yonadi.",
+   "urgu": [
+    "besh yil",
+    "atmosferada yonadi"
+   ],
+   "keyin": 0.8,
+   "manba": "starlink.com Commitment to Space Sustainability; engadget.com/2212810"
+  },
+  {
+   "id": "yakun",
+   "matn": "Demak, yoʻldosh uchadi, antenna qotib turadi. Buriladigani faqat nur.",
+   "urgu": [
+    "faqat nur"
+   ],
+   "keyin": 1.1
+  }
+ ],
+ "effektlar": [
+  {
+   "tur": "vuv",
+   "sahna": "savol",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "taxlam",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "qanot",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "holl",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "yulduz",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "panjara",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "yol",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "masofa",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "almashish",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "lazer",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "sigim",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "soni",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "chetlash",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "umr",
+   "ulush": 0.0
+  },
+  {
+   "tur": "vuv",
+   "sahna": "yakun",
+   "ulush": 0.0
+  },
+  {
+   "tur": "tik",
+   "sahna": "qanot",
+   "soz": "oʻttiz"
+  },
+  {
+   "tur": "tik",
+   "sahna": "batareya",
+   "soz": "batareya"
+  },
+  {
+   "tur": "tik",
+   "sahna": "ichi",
+   "soz": "batareya"
+  },
+  {
+   "tur": "tik",
+   "sahna": "ichi",
+   "soz": "argon"
+  },
+  {
+   "tur": "tik",
+   "sahna": "ichi",
+   "soz": "gʻildiraklari"
+  },
+  {
+   "tur": "tik",
+   "sahna": "argon",
+   "soz": "argon"
+  },
+  {
+   "tur": "tik",
+   "sahna": "holl",
+   "soz": "elektronlarni"
+  },
+  {
+   "tur": "tik",
+   "sahna": "holl",
+   "soz": "argon"
+  },
+  {
+   "tur": "tik",
+   "sahna": "yulduz",
+   "soz": "yulduzlardan"
+  },
+  {
+   "tur": "tik",
+   "sahna": "gildirak",
+   "soz": "gʻildirakni"
+  },
+  {
+   "tur": "tik",
+   "sahna": "yassi",
+   "soz": "yassi"
+  },
+  {
+   "tur": "tik",
+   "sahna": "yol",
+   "soz": "yoʻldoshga"
+  },
+  {
+   "tur": "tik",
+   "sahna": "yol",
+   "soz": "stansiyaga"
+  },
+  {
+   "tur": "tik",
+   "sahna": "almashish",
+   "soz": "qayta"
+  },
+  {
+   "tur": "tik",
+   "sahna": "sigim",
+   "soz": "ming"
+  },
+  {
+   "tur": "skan",
+   "sahna": "batareya",
+   "ulush": 0.12
+  },
+  {
+   "tur": "skan",
+   "sahna": "panjara",
+   "ulush": 0.02
+  },
+  {
+   "tur": "zarba",
+   "sahna": "otilish",
+   "soz": "otib"
+  },
+  {
+   "tur": "zarba",
+   "sahna": "jarayon",
+   "soz": "nur"
+  },
+  {
+   "tur": "zarba",
+   "sahna": "lazer",
+   "soz": "lazer"
+  },
+  {
+   "tur": "zarba",
+   "sahna": "masofa",
+   "soz": "toʻrt"
+  },
+  {
+   "tur": "zarba",
+   "sahna": "umr",
+   "soz": "yonadi"
+  }
+ ],
+ "fon": {
+  "tur": "shamol",
+  "db": -34
+ }
+}

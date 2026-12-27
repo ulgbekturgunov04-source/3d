@@ -1,0 +1,40 @@
+import json
+S=[]
+def s(id,matn,urgu,keyin=.35,manba=None,**q):
+    d={"id":id,"matn":matn,"urgu":urgu,"keyin":keyin,**q}
+    if manba: d["manba"]=manba
+    S.append(d)
+s("ilgak","Bu yoʻldosh sekundiga yetti yarim kilometr uchadi. Internet beradigan antennasi esa burilmaydi.",["yetti yarim kilometr","burilmaydi"],.35,"v = sqrt(398600/6921) = 7,59 km/s; orbitalradar.com/satellite/56361; fcc.report/IBFS/SAT-LOA-20170726-00110/1252848.pdf")
+s("savol","Unda signal sizni qanday topadi? Javobi uning ichida.",["qanday topadi"],.45)
+s("taxlam","Raketada u yassi quti. Yigirma toʻqqiztasi bitta uchirishga sigʻadi.",["yassi quti","Yigirma toʻqqiztasi"],.7,"spaceflightnow.com/2026/07/04 (29 ta V2 Mini); eoportal.org/satellite-missions/starlink (taxlam)")
+s("qanot","Orbitada qanotlari garmonday ochiladi. Chetdan chetgacha oʻttiz metr.",["garmonday","oʻttiz metr"],.6,"spaceflightnow.com/2023/02/26")
+s("batareya","Quyoshda qanotlar tok beradi, Yer soyasida esa batareya ishlaydi.",["batareya"],.6,"umumiy prinsip; past orbitada har aylanishning bir qismi soyada oʻtadi")
+s("ichi","Qutining ichida batareya bloklari, argon baklari, burilish gʻildiraklari va elektronika bor.",["Qutining ichida"],.6,"tarkibi: eoportal.org/satellite-missions/starlink; joylashuvi shartli")
+s("argon","Uni argon dvigateli itaradi. Bu dvigatelda olov yoʻq. Argon arzon gaz, shuning uchun oldingi kripton oʻrnini egalladi.",["argon dvigateli","olov yoʻq"],.4,"starlink.com/technology; spaceflightnow.com/2023/02/26")
+s("holl","Magnit maydon elektronlarni halqa boʻylab aylantiradi. Ular argon atomiga urilib, uni zaryadli ionga aylantiradi.",["elektronlarni","zaryadli ionga"],.5,"en.wikipedia.org/wiki/Hall-effect_thruster")
+s("otilish","Elektr maydon ionlarni sekundiga yigirma besh kilometr tezlikda otib yuboradi.",["yigirma besh kilometr"],1.2,"Isp 2500 s * 9,81 = 24,5 km/s")
+s("kuch","Itarish kuchi oʻn yetti gramm yukning ogʻirligicha, lekin u soatlab toʻxtamaydi.",["oʻn yetti gramm","soatlab toʻxtamaydi"],.5,"170 mN / 9,81 = 17,3 g")
+s("yulduz","Yoʻldosh qayerga qaraganini yulduzlardan biladi.",["yulduzlardan"],.4,"eoportal.org/satellite-missions/starlink (star tracker)")
+s("gildirak","Burilish uchun ichidagi gʻildirakni aylantiradi. Gʻildirak bir tomonga, quti esa teskari tomonga buriladi.",["gʻildirakni","teskari tomonga"],1.4,"control.asu.edu/Classes/MAE462/462Lecture15.pdf")
+s("yassi","Pastida esa yassi antennalar.",["yassi antennalar"],.4,"starlink.com/technology")
+s("panjara","Har biri mitti antennalar panjarasi. Ular toʻlqinni navbat bilan, sal kechikib chiqaradi.",["mitti antennalar","sal kechikib"],.3,"en.wikipedia.org/wiki/Phased_array; analog.com Phased Array Antenna Patterns, Part 1")
+s("jarayon","Toʻlqinlar qoʻshiladi va nur oʻzi buriladi.",["nur oʻzi buriladi"],3.6,"faza qadami = 360 * (d/lambda) * sin(burchak)")
+s("sir","Motor ham, sharnir ham kerak emas. Faqat kechikish oʻzgaradi.",["Faqat kechikish"],.6)
+s("yol","Soʻrovingiz likopchadan yoʻldoshga chiqadi, undan yerdagi stansiyaga tushib, internetga ulanadi.",["yoʻldoshga","yerdagi stansiyaga"],.8,"starlink.com/technology; eoportal.org/satellite-missions/starlink")
+s("masofa","Eski aloqa yoʻldoshlari oʻttiz olti ming kilometr balandda. Signal ularga ikki yuz qirq millisekundda borib keladi, Starlinkka esa toʻrt millisekundda.",["oʻttiz olti ming","ikki yuz qirq","toʻrt millisekundda"],.8,"2*35786/299,8 = 239 ms; 2*550/299,8 = 3,7 ms")
+s("almashish","Lekin past yoʻldosh tez uchib ketadi. Shuning uchun har oʻn besh sekundda aloqa qayta taqsimlanadi.",["oʻn besh sekundda"],.7,"arxiv.org/html/2307.00402v1; arxiv.org/html/2601.13790v1")
+s("lazer","Yoʻldoshlar bir-biri bilan lazer orqali ham gaplashadi. Shu sabab okean oʻrtasida ham internet bor. Vakuumda yorugʻlik shisha toladagidan qariyb bir yarim barobar tez yuradi.",["lazer orqali","okean oʻrtasida"],.6,"starlink.com/technology; ispreview.co.uk 2021/09")
+s("sigim","Bitta yoʻldosh sekundiga taxminan toʻqson gigabit tarqatadi va uni koʻplab nurlarga boʻladi. Yangi avlodi ming gigabitga moʻljallangan.",["toʻqson gigabit","ming gigabitga"],.7,"V2 Mini: 80-96 Gbit/s (tomshardware, ispreview); V3: 1 Tbit/s (starlink 2024 hisoboti)")
+s("soni","Ularning soni oʻn mingdan oshgan.",["oʻn mingdan"],.7,"ispreview.co.uk, 2026-yil avgust: 30-iyun holatiga ≈10 200")
+s("chetlash","Toʻqnashmaslik uchun yarim yilda ikki yuz ming martadan koʻp chetlashgan.",["ikki yuz ming"],.7,"SpaceX FCC hisoboti: 207 152 (2025-dekabr - 2026-may), space.com")
+s("umr","Umri taxminan besh yil. Oxirida dvigatel uni pastga tushiradi va u atmosferada yonadi.",["besh yil","atmosferada yonadi"],.8,"starlink.com Commitment to Space Sustainability; engadget.com/2212810")
+s("yakun","Demak, yoʻldosh uchadi, antenna qotib turadi. Buriladigani faqat nur.",["faqat nur"],1.1)
+E_=[]
+def e(tur,sahna,soz=None,ulush=0.0):
+    d={"tur":tur,"sahna":sahna}; d.update({"soz":soz} if soz else {"ulush":ulush}); E_.append(d)
+for x in ["savol","taxlam","qanot","holl","yulduz","panjara","yol","masofa","almashish","lazer","sigim","soni","chetlash","umr","yakun"]: e("vuv",x)
+for a,b in [("qanot","oʻttiz"),("batareya","batareya"),("ichi","batareya"),("ichi","argon"),("ichi","gʻildiraklari"),("argon","argon"),("holl","elektronlarni"),("holl","argon"),("yulduz","yulduzlardan"),("gildirak","gʻildirakni"),("yassi","yassi"),("yol","yoʻldoshga"),("yol","stansiyaga"),("almashish","qayta"),("sigim","ming")]: e("tik",a,b)
+e("skan","batareya",None,.12); e("skan","panjara",None,.02)
+for a,b in [("otilish","otib"),("jarayon","nur"),("lazer","lazer"),("masofa","toʻrt"),("umr","yonadi")]: e("zarba",a,b)
+json.dump({"mavzu":"Starlink sunʼiy yoʻldoshi: tuzilishi, imkoniyati va ishlashi","fps":30,"tezlik":14.2,"urgu_rang":"#FFB020","sahnalar":S,"effektlar":E_,"fon":{"tur":"shamol","db":-34}},open("reja.json","w"),ensure_ascii=False,indent=1)
+print(sum(len(x["matn"]) for x in S),"belgi")
