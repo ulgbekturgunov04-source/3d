@@ -10,7 +10,7 @@
     { "id": "panjara", "matn": "Har biri mitti antennalar panjarasi. Ular toʻlqinni navbat bilan, sal kechikib chiqaradi.", "urgu": ["mitti antennalar", "sal kechikib"], "keyin": 0.3, "manba": "en.wikipedia.org/wiki/Phased_array; analog.com Phased Array Antenna Patterns, Part 1" },
     { "id": "jarayon", "matn": "Toʻlqinlar qoʻshiladi va nur oʻzi buriladi.", "urgu": ["nur oʻzi buriladi"], "keyin": 3.6, "manba": "faza qadami = 360 * (d/lambda) * sin(burchak), d = lambda/2" },
     { "id": "almashish", "matn": "Har oʻn besh sekundda aloqa qayta taqsimlanadi.", "urgu": ["oʻn besh sekundda"], "keyin": 0.7, "manba": "arxiv.org/html/2307.00402v1; arxiv.org/html/2601.13790v1" },
-    { "id": "lazer", "matn": "Yoʻldoshlar esa bir-biri bilan lazer orqali gaplashadi.", "urgu": ["lazer orqali"], "keyin": 0.6, "manba": "starlink.com/technology: 3 ta lazer, 200 Gbit/s gacha" },
+    { "id": "lazer", "matn": "Yoʻldoshlar esa bir-biri bilan lazer orqali gaplashadi. Shuning uchun okean oʻrtasida ham internet bor.", "urgu": ["lazer orqali", "okean oʻrtasida"], "keyin": 0.5, "manba": "starlink.com/technology: 3 ta lazer, 200 Gbit/s gacha; okean ustida: ispreview.co.uk 2021/09, newspaceeconomy.ca 2026/05" },
     { "id": "yakun", "matn": "Yoʻldosh uchadi, antenna qotib turadi. Buriladigani faqat nur.", "urgu": ["faqat nur"], "keyin": 1.1 }
   ],
   "effektlar": [
