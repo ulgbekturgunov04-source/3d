@@ -1,0 +1,25 @@
+{
+  "mavzu": "Planetar reduktor",
+  "fps": 30,
+  "tezlik": 13.5,
+  "urgu_rang": "#FFB020",
+  "sahnalar": [
+    { "id": "ilgak", "matn": "Motor toʻrt marta aylandi. Val esa atigi bir marta.", "urgu": ["toʻrt marta", "bir marta"], "keyin": 0.35, "manba": "nisbat = 1 + 54/18 = 4" },
+    { "id": "savol", "matn": "Qolgan uch aylanish qayerga ketdi?", "urgu": ["uch aylanish"], "keyin": 0.3 },
+    { "id": "ochish", "matn": "Qobiq ichida markaziy shesternya bor. Atrofida uchta sayyora shesternya, tashqarida esa qoʻzgʻalmas halqa.", "urgu": ["markaziy shesternya", "uchta sayyora", "qoʻzgʻalmas halqa"], "keyin": 0.3 },
+    { "id": "jarayon", "matn": "Markaz aylanadi, sayyoralar halqa boʻylab yumalaydi va valni sekin tortadi.", "urgu": ["yumalaydi"], "keyin": 2.2 },
+    { "id": "hisob", "matn": "Halqada ellik toʻrt tish, markazda oʻn sakkiz. Nisbat: toʻrtga bir.", "urgu": ["ellik toʻrt", "oʻn sakkiz", "toʻrtga bir"], "keyin": 0.3, "manba": "tishlar soni shu modelda tanlangan" },
+    { "id": "yakun", "matn": "Yoʻqolgan aylanish kuchga aylandi. Val sekinroq, lekin deyarli toʻrt barobar kuchli.", "urgu": ["kuchga aylandi", "toʻrt barobar"], "keyin": 0.9 }
+  ],
+  "effektlar": [
+    { "tur": "vuv", "sahna": "ochish", "ulush": 0.0 },
+    { "tur": "skan", "sahna": "ochish", "ulush": 0.02 },
+    { "tur": "tik", "sahna": "ochish", "soz": "markaziy" },
+    { "tur": "tik", "sahna": "ochish", "soz": "uchta" },
+    { "tur": "tik", "sahna": "ochish", "soz": "qoʻzgʻalmas" },
+    { "tur": "vuv", "sahna": "hisob", "ulush": 0.0 },
+    { "tur": "zarba", "sahna": "hisob", "soz": "toʻrtga" },
+    { "tur": "vuv", "sahna": "yakun", "ulush": 0.0 }
+  ],
+  "fon": { "tur": "motor", "db": -30 }
+}
