@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D texnika</title>
+<style>
+html,body{margin:0;height:100%;background:#0d1417;color:#fff;font:15px/1.4 Inter,"Segoe UI",Arial,sans-serif}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+#kadr{height:calc(100% - 64px);max-width:100%;aspect-ratio:9/16;object-fit:contain;touch-action:none;cursor:grab}
+#pult{display:flex;gap:12px;align-items:center;width:min(94vw,520px);height:44px}
+#pult button{min-width:44px;height:44px;border:0;border-radius:8px;background:#26343a;color:#fff;font:inherit;padding:0 14px;cursor:pointer}
+#pult input{flex:1;min-width:0;accent-color:#ffb020}
+body.render{display:block;background:#000}body.render #pult{display:none}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="kadr"></canvas>
+<div id="pult"><button id="oyna" aria-label="Ijro yoki pauza">Pauza</button><input id="vaqt" type="range" min="0" max="1" step="0.0001" value="0" aria-label="Vaqt"><button id="asl">Kamera</button></div>
+<script type="module" src="./kirish.js"></script>
+</body>
+</html>

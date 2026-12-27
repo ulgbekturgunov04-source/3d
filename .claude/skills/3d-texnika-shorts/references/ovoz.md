@@ -9,11 +9,11 @@ Tartib: foydalanuvchi o'zi yozib bergan ovoz → ulangan ovoz xizmati (ElevenLab
 1. Ovozlar ro'yxatini til filtri bilan oling (`languages: ["uz"]`). Ovoz id sini xotiradan yozmang. Foydalanuvchining o'z klonlangan ovozi chiqsa, uni ishlatishdan oldin so'rang. Texnika uchun xotirjam, ishonchli, ravon ovoz mos.
 2. Ssenariyni **bitta** yozuv qilib o'qiting (sahnalar orasida yangi qator). Bo'laklab o'qitilsa ohang har jumlada qaytadan boshlanadi. Ko'p krediti ketadigan variantlar sonini 1 ga tushiring va narxini oldindan ayting.
 3. Faylni `ovoz/hammasi.mp3` ga saqlang.
-4. So'z vaqtlari: shu yozuvni transkripsiya qiling (ElevenLabs Scribe `words` qaytaradi) va `ovoz/hammasi.json` ga yozing. Format: `[{"text": "...", "start": 0.12, "end": 0.48}]` yoki `{"words": [...]}`. Transkript imlosi biroz farq qilsa, `vaqt.py` ssenariyga moslaydi; 60% dan kami mos kelsa to'xtaydi.
+4. So'z vaqtlari `ovoz/hammasi.json` ga yoziladi. ElevenLabs nutq natijasining o'zida `words` (so'z, boshi, oxiri) bor: `creative_get_flow_run_status` javobidan oling, alohida transkripsiya va kredit kerak emas. Bo'lmasa yozuvni transkripsiya qiling. Audio havolasi ochilmasa, javobdagi `fallback_download_url` ni ishlating. Format: `[{"text": "...", "start": 0.12, "end": 0.48}]` yoki `{"words": [...]}`. Transkript imlosi biroz farq qilsa, `vaqt.py` ssenariyga moslaydi; 60% dan kami mos kelsa to'xtaydi.
 
 **Foydalanuvchi yozgan ovoz:** bitta fayl bo'lsa yuqoridagi 4-qadam. Alohida fayllar bo'lsa `ovoz/<sahna id>.mp3`: so'z vaqti fayl ichida harf soniga qarab taxminlanadi, sahna chegarasi aniq bo'ladi, so'z yonishi ±0,2 s farq qilishi mumkin.
 
-Tinglab tekshiring: atamalar, raqamlar, `oʻ` va `gʻ`. Noto'g'ri o'qilgan so'zni ovoz matnida talaffuziga yaqin yozing, keyin subtitrda to'g'ri imlo qolishini tekshiring.
+Tinglab tekshiring: atamalar, raqamlar, `oʻ` va `gʻ`. Qisqartma va belgili nomni (masalan "S-300V4") ovozga harflab yuboring ("es uch yuz ve toʻrt"), `reja.json` da esa asl yozuvini qoldiring: `vaqt.py` ikkalasini o'zi moslaydi. Noto'g'ri o'qilgan so'zni ovoz matnida talaffuziga yaqin yozing, keyin subtitrda to'g'ri imlo qolishini tekshiring.
 
 Yozuvdagi jimlikni saqlash shart emas: `vaqt.py` sahnalarni kesib, `keyin` va `oldin` qiymatlariga qarab o'zi joylaydi.
 

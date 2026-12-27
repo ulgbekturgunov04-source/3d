@@ -57,6 +57,13 @@ return {
 - Rang: qobiq bosiq, ichki detallar bir-biridan ajraladigan 3–4 rang, urg'u rangi modelda boshqa joyda uchramasin.
 - Tashqi GLB: `GLTFLoader` bilan `qur` dan oldin yuklang (`qur` sinxron). Litsenziyani yozib qo'ying.
 
+## Ko'p sahnali video
+
+- Har sahnaga alohida kamera yo'li yozing, `kadr(t)` da sahna `id` siga qarab tanlang. Harakatlanayotgan obyektni kuzatish uchun kalitlarni obyekt joyidan hisoblab chiqaring.
+- Sekinlashtirish: voqea vaqti `u` ni video vaqti `t` dan alohida funksiya bilan oling (`u = uVaqt(t)`), fizika faqat `u` ga bog'lansin. Halqa uchun oxirgi `u` birinchisiga teng bo'lsin.
+- Katta sahnada `studiya` soyasi yetmaydi: yo'naltirilgan yorug'likning `shadow.camera` chegarasini kattalashtiring.
+- Yorliq uzun chiziq bilan butun kadrni kesib o'tsa, `joy` ni detal yoniga, obyekt yo'q tomonga ko'chiring.
+
 ## Halqa
 
 Oxirgi kadr birinchisiga teng bo'lishi uchun uchta narsa davriy bo'lsin: kameraning birinchi va oxirgi kaliti bir xil, aylanish burchagi butun son marta, qobiq va yozuvlar boshlang'ich holatda. Davriy qilib bo'lmasa, oxirgi 0,4 s da birinchi kadrga eriting (kamera shu paytgacha sekinlashgan bo'lsin):
